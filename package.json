@@ -1,0 +1,14 @@
+{
+  "name": "sass-npm-produccion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Compilación Sass y preparación de archivos para producción",
+  "scripts": {
+    "scss": "sass --no-source-map scss:css",
+    "build": "npm run scss && shx rm -rf distri && shx mkdir -p distri/css distri/scss && shx cp index.html distri/index.html && shx cp css/styles.css distri/css/styles.css && shx cp scss/styles.scss distri/scss/styles.scss"
+  },
+  "devDependencies": {
+    "sass": "^1.83.0",
+    "shx": "^0.3.4"
+  }
+}

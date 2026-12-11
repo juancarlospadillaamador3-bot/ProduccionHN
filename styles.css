@@ -1,0 +1,66 @@
+/* CSS compilado desde scss/styles.scss. Ejecuta npm run scss para regenerarlo. */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f4f6f9;
+  color: #263238;
+  font-family: Arial, sans-serif;
+}
+
+.encabezado {
+  margin: 0 0 24px;
+  padding: 32px 20px;
+  background-color: #173b67;
+  color: white;
+  text-align: center;
+}
+
+.contenedor {
+  width: min(900px, 90%);
+  margin: 0 auto;
+}
+
+.tarjeta {
+  margin: 16px 0;
+  padding: 24px;
+  border-radius: 10px;
+}
+
+.tarjeta-amarilla {
+  background-color: #f4c542;
+  color: #263238;
+  border: 1px solid #e9b70e;
+}
+
+.tarjeta-roja {
+  background-color: #d94a4a;
+  color: white;
+  border: 1px solid #c12828;
+}
+
+.tarjeta-verde {
+  background-color: #3a9d68;
+  color: white;
+  border: 1px solid #2d7c52;
+}
+
+.pie {
+  margin-top: 30px;
+  padding: 18px;
+  background-color: #263238;
+  color: white;
+  text-align: center;
+}
+
+@media (min-width: 700px) {
+  .contenedor {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+  .tarjeta { margin: 0; }
+}

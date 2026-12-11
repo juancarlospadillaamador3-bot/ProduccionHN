@@ -1,0 +1,62 @@
+// Variables de color solicitadas
+$amarillo: #f4c542;
+$rojo: #d94a4a;
+$verde: #3a9d68;
+$texto: #263238;
+$fondo: #f4f6f9;
+
+// Mixin con márgenes, padding y colores
+@mixin estilo-tarjeta($color-fondo, $color-texto: $texto) {
+  margin: 16px 0;
+  padding: 24px;
+  background-color: $color-fondo;
+  color: $color-texto;
+  border-radius: 10px;
+  border: 1px solid darken($color-fondo, 10%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: $fondo;
+  color: $texto;
+  font-family: Arial, sans-serif;
+}
+
+.encabezado {
+  margin: 0 0 24px;
+  padding: 32px 20px;
+  background-color: #173b67;
+  color: white;
+  text-align: center;
+}
+
+.contenedor {
+  width: min(900px, 90%);
+  margin: 0 auto;
+}
+
+.tarjeta-amarilla { @include estilo-tarjeta($amarillo); }
+.tarjeta-roja { @include estilo-tarjeta($rojo, white); }
+.tarjeta-verde { @include estilo-tarjeta($verde, white); }
+
+.pie {
+  margin-top: 30px;
+  padding: 18px;
+  background-color: #263238;
+  color: white;
+  text-align: center;
+}
+
+@media (min-width: 700px) {
+  .contenedor {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+  .tarjeta { margin: 0; }
+}
